@@ -1,30 +1,20 @@
 #EXTM3U
 # Playlist created by @kgkaku
-# Generated on: 2026-12-05 at 06:41:44
-# Total: 5 | Active: 5
-
-#EXTINF:-1 tvg-id="11" tvg-name="KBS1" tvg-logo="https://padmin.static.kbs.co.kr/live/2025/2/3/1738538621612_433742.png" group-title="KBS",KBS1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://onair.kbs.co.kr/
-https://1tv.gscdn.kbs.co.kr/1tv_3.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xdHYuZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTY2MjU2MDN9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=IjjDmfTjwT8-TXoOMBbE4RwgVfb6grETWEi9D-szBOeRJtby9EoGxU4ZQlo8kxhkDIRRUIgFPrrYUGN5FTtMQSU2Z0AnIgK~LKvtolIa~mqzJcWkTetaXuDPOYlr6NEDuv7f4bvk0v6sSUCnPDzVzinsfZ0GhzCajNjJVppE2TI7wuht-ePxXiRqsuFqAD-0FN81CaPLK59-mlkR8bVpzZ~ViAcJ11oiiwfc-VesVV8q-N814VAYI-Qu4VxHO5Pn5N-85AKrzgXt95CmW5oAL0NLcI-8wZiWTftIyg8C~JUGw51OSC4M~ebKSFECdiswjOO0shbLxfYudV~SourFoQ__
+# Generated on: 2026-12-05 at 20:03:10
+# Total: 3 | Active: 3
 
 #EXTINF:-1 tvg-id="12" tvg-name="KBS2" tvg-logo="https://padmin.static.kbs.co.kr/live/2025/2/3/1738538621669_433753.png" group-title="KBS",KBS2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://onair.kbs.co.kr/
-https://2tv.gscdn.kbs.co.kr/2tv_1.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8ydHYuZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTY2MjU1OTB9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=PcOojS6leT2BGOtBes-KZ9ox8jKpjXxxhD6Si1SodilLgOjg~AI4EL1-03tvytl~Noc5uOWJC20UkyA1q04~awen8mJw4pQfve1wY8T73S0fPlZ0CBTq9EQCKdzxz8UqWREZw6MY6NWdZP8xHQBPd4Od9Int6SAZOIU3Wl1t-GQAr107Q9BNNtSVGwZwcmKcUd-J4aPGNiAYfdwVfK9DPNljzupgkq0rKu-TjTul~SruCeEWFe3pngElwQoWM4op93pIWjRC3GQqy-lxgHMrqCl6uhrVO0XhbvHJf~Sw8RZZ82CccG1DXz4FaUpA465I68-pWZkZeNGhjus1JZbUAw__
-
-#EXTINF:-1 tvg-id="14" tvg-name="KBS World" tvg-logo="https://padmin.static.kbs.co.kr/live/2025/2/3/1738538621754_433764.png" group-title="KBS",KBS World
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://onair.kbs.co.kr/
-https://world.gscdn.kbs.co.kr/world-01/world-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly93b3JsZC5nc2Nkbi5rYnMuY28ua3Ivd29ybGQtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjYyNTU4N319fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=Oi3q3wt00jSjX55QGIeuKWfevJoQpXwjvCMbj-~SfKjnlBUicHX90-ipz1rldx-20x5skqEeaQ305JsVwe2OZo7KpONhSEX4alI1YKz2v0Ne45C63yH~VucsNofaUO8i4j6L2vaFL58ISbHgjJYLoPlb1mA5ykzHcukKEcNpvy77OaZ4TfyxrT-Zh79JbwT9S34HQ3OX~ii7dqxCEAz8~ZDwcXZTtHTtIZd8UV1zLtjHcohHjSRlqiv4L1s0S~Cpog0nXMTwiT4arwFytTt-0Z3UrFdcu~RUeXyTeWqe1P03L~JUvttY4aknGfprnlMIeNt5kunDgbbnMsnRsWy1-Q__
+https://2tv.gscdn.kbs.co.kr/2tv_1.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8ydHYuZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTY2NzM2OTd9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=FqL2oxzS0icxIaRoJOP~VTNujjH-sxslGgV7wqKTdYLQYMN3n6YBHoZ0o5p9XKY6rQ1ly~4cc0zbHcsAIMa6WjiAmzTi-pPrx9p81Ih9hKhcpc5mD07IouR0W0WK4Pl4g-Vg-rOyLRVg2rbE3ojqgnpAXbl6fhnkxHS4pusoCz6Ln7WPseKB6ky-GCMJ0hnUzVmyHMVotXB5LtYcn05fYG67C5MJE9sSg4ya2o1sIjKCE3KI29AZ6q3zOUE5hEIXv9JAZFVx~ZdzcGJNXuQNUgp~uWy59XYjRyTQiPz-46I~-qq8e~nwCFt7cVIe1iMVRIKf-FrHxFlSaQfd8ahbgg__
 
 #EXTINF:-1 tvg-id="81" tvg-name="KBS24" tvg-logo="https://padmin.static.kbs.co.kr/live/2025/3/21/1742522477055_445256.png" group-title="KBS",KBS24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://onair.kbs.co.kr/
-https://news24.gscdn.kbs.co.kr/news24-02/news24-02_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9uZXdzMjQuZ3NjZG4ua2JzLmNvLmtyL25ld3MyNC0wMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NjI1NTcyfX19XX0_&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=J28iY1agVq~7wVIF2EEBFlXR8ivyml39WRTiBK8M4phP4~pd68MayWU~Ikwn4ysmEBXg1~ZS3TuSqYrNSUwQJxCh3lDKvPOtev1SN2803yKjOvkYC-THK~iaOgYiEX7~tG9XTgy7GN-U-Y-4qXyFiSg-NySqNJpgYzmG6YTQm2DiSv-p~blbqcdW9c~32EQBxR1TtSP-3dj8vQPpCtokxAooHn9s9W~RuQhAwhC6t697vfEqQhrIerRkELf6RzI5rgb--w8JOd5Yp-TcvodKQ-Pa2wnKyTrTdUZvMu8mPJONTIAju6QSeeM0rRaCmf8EQ~tiVMUS~2a~38P2EoUy0w__
+https://news24.gscdn.kbs.co.kr/news24-02/news24-02_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9uZXdzMjQuZ3NjZG4ua2JzLmNvLmtyL25ld3MyNC0wMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NjczNjk0fX19XX0_&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=V5bAaANIa-DmFwaZ2FpTAIrT2JESZjEkZdXSNEqXJ44O24-DP2WhvmLnVYZX30bnufNYAoEUzjrYx~1X6ryRRFcYIeCkAxz6n7tJaU1Nv3Ec3aThSqArR5xtomzWizsWTUfuPPCsv7XNUJJCKCvm3vXJwXpBTONdqVuY7oLuTiidy6~FBu5PQh1w7HtKlkQQXBB2UibK9QBEcvPp7MRCjm1L~TrcF03wYKYrYfXyyH90WVKFGJyNrfuksAS-LMIA9r499R-V8eu7rJClpsPpLXa06tHGV1hk6AZoViSDJbrQ5GvlncNYmOcZKViGcIG~nRsog46OaNRglErtOPGfmQ__
 
 #EXTINF:-1 tvg-id="N93" tvg-name="KBS Life" tvg-logo="https://padmin.static.kbs.co.kr/live/2025/3/11/1741700049056_443904.png" group-title="KBS",KBS Life
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://onair.kbs.co.kr/
-https://kbsnlife.gscdn.kbs.co.kr/kbsnlife-01/kbsnlife-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNubGlmZS5nc2Nkbi5rYnMuY28ua3Iva2JzbmxpZmUtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjYyNTYyMn19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=iePhjOUwRhGZ2iMKXkTSskaKeTdrzYF8LiL9bYSQcNA5vJZuHDBC6rsGYqOeinCs38UHA8Z89I2wCscr4KLKP2uCxXLPp7bCSvCVzFz-MNZ0WEe5gGDqaxkcp38BNch-oMF-hMcQ3bHf~Y8NCu17NM6lHD2abTEnoy3U4CUphgqaFkxxOUMcv0ZUwcHd4H0yIXOnNhm-QoVFlFoXlgKPRS9cAEwazLgF-vFeUN2cnR9EmpY4aWx5xvefHBCzdLvsPNOcqv40yFaCEni7UlMOdSlKVFlpFHpPSUdoEMQd9-DfIKlOXZPEN27Aovp795vcA-G2woFhiHO8~ciX4rt~uA__
+https://kbsnlife.gscdn.kbs.co.kr/kbsnlife-01/kbsnlife-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNubGlmZS5nc2Nkbi5rYnMuY28ua3Iva2JzbmxpZmUtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjY3Mzc1OH19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=Ud58YPwHXFqVgKCfJdc8dCHCpElqh22dO4iahN0mBDEer1BsG8-isZRKxwQa~PAnhgeEgw78RaiUsMhSf2wFVvt3IgsnMB2rVLRbvdwRJaJ6M2Adz1gn3LVE6UlmXIpdZB1pFl1TyFlp4OTbI3lckrBZnDCUkHseyz~H7tMLxud6VQrcBrGCAU4V-FAnVrdEm9YJWg9l8AZaVyF6B2TFDpe6zGFL3oW4L~OH574wpxhWdL6wO3lh4Vsqtu-ADXeKRh0sQQ-CfJTU1awifypP3JushhUJIN6iMokr~VEch6PVp2MV-M6gkmOhQe8ljYLHLUaWAvL-GQp8YAgfRrioDQ__
 
