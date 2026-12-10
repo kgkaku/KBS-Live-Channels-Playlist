@@ -1,10 +1,10 @@
 #EXTM3U
 # Playlist created by @kgkaku
-# Generated on: 2026-12-08 at 17:53:04
+# Generated on: 2026-12-10 at 13:38:36
 # Total: 1 | Active: 1
 
-#EXTINF:-1 tvg-id="11" tvg-name="KBS1" tvg-logo="https://padmin.static.kbs.co.kr/live/2025/2/3/1738538621612_433742.png" group-title="KBS",KBS1
+#EXTINF:-1 tvg-id="12" tvg-name="KBS2" tvg-logo="https://padmin.static.kbs.co.kr/live/2025/2/3/1738538621669_433753.png" group-title="KBS",KBS2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://onair.kbs.co.kr/
-https://1tv.gscdn.kbs.co.kr/1tv_3.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xdHYuZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTY5MjUwMTR9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=fU-jYZ46HpAohFOfaDOYDbjKIfMhfs74A899heRiSwAfhfnbbEsd0ZwNHyZdB8On3uQ79noCwGGfQ531iFzjxbqqiTpSyEWOoX1jRbiWFtWT1uynj-FAi~mvBVYyrMpHSQpCNIcHflpgpjLJTnEW2tBqpBHBuOmA6Q6qn2ZNb2m4XcMvrAFE8egbNPjcfnu~c3kJ92Rllaw09lhwT10z5MiqHDj00pS01uLvioLDJPQj095ObG0tCyAQQeuGUXut76MxOcJ~G30YqP8ChtLQzH-wlwAP2UKcO3Mn3JujTf59n-BHKmjCDsKV9GL7oZo7Zq9vynhGwCjqVZKJXGYFVw__
+https://2tv.gscdn.kbs.co.kr/2tv_1.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8ydHYuZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcwODI1Njd9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=Nv2bFLyqGgtrjN1zDQJnaqdI6skpPyJ5~AGzWP298Jm87c5Ms9QTgccZazS2usb6YOIOCHoTbyxAUzAq9uVTdJgry2R8~JQkPWiW9ssWoAsHE7rRSjEN9R3N8j0A6N7wA2on4KTuAKM7sciOMxgbbpI42eiUfrRow-7~0m1NLr5ENgx6v2EBcOLJtmx8XhvaXYue-JP~TU5HcRz~FuRV0SMB8T9fk2rdKAdslijFBBd6iV0aDr-blFabaaiSZV6JuRDfRG826L~vW-zx7oaB4IScloYdmTAOpudK8T1lmeh46iRTNWKyoGk3tk5T8F~rsWhwCzyio9RmrtJIfsaChQ__
 
