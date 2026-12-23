@@ -1,10 +1,15 @@
 #EXTM3U
 # Playlist created by @kgkaku
-# Generated on: 2026-12-18 at 21:44:05
-# Total: 1 | Active: 1
+# Generated on: 2026-12-23 at 22:42:45
+# Total: 2 | Active: 2
 
-#EXTINF:-1 tvg-id="11" tvg-name="KBS1" tvg-logo="https://padmin.static.kbs.co.kr/live/2025/2/3/1738538621612_433742.png" group-title="KBS",KBS1
+#EXTINF:-1 tvg-id="14" tvg-name="KBS World" tvg-logo="https://padmin.static.kbs.co.kr/live/2025/2/3/1738538621754_433764.png" group-title="KBS",KBS World
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://onair.kbs.co.kr/
-https://1tv.gscdn.kbs.co.kr/1tv_3.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xdHYuZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTc4MDI4Nzl9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=fNtpPdkkXuFjVPG9BpZVqQlEXJjd6UE2bsZ-AXvCEBFbTEpTd37vUcfcxAXvnihhprWD3ZBVfZbfgP0zX4qIwyMkfogEsQbsYjF~OGxkGPRJS6Q~I6sRvDZM6~~m5bH5qAMZ8BhVY1GtQ24NghANfX145Cf1BEucun0eX7Znv2CVAQvKe~dekB19RnOOkdqeDNcMqRBrJoSsJCsAvppm5~7AakKMYYen1Lq3XC0xBFkqnE2A0vdBmV4tgMW3FkDTDmlPvHPUydEvzTxdOY536D6tY5N3nMQKSQjY1zv8-cL2i8RTRsCbMggqLarQ51VUYlVcCqaYrsc91MeLp0EE~Q__
+https://world.gscdn.kbs.co.kr/world-01/world-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly93b3JsZC5nc2Nkbi5rYnMuY28ua3Ivd29ybGQtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODIzODQ2MX19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=fHKeTegV0s~D3TDUyprkD8dldfv3dGZS5SZjUblKtxpjc1fBDA~yh0l31E5D3OW~y3p2SklHnicrr4ApgsWsfUcub5uy~EeUlpw4a--nHWRpnVsHFhSCEG58MlHX0d26tZUnPg~bsFQ2xipAHFLYY-TrxXKgKqWa7-SomMQeHd-tfOjr1DSD0d4VL5HTZWxEFGMrzvfjNVn-V41zI3~sEjFaejfSz5f-6HcXnNBZIZ-VGAukoBgFh8qJZiS~flZ32dbssV2G-5eclI4R8pUtqKJu0gP7Y7OrVe898Wb30IgYi0f13ltZti1HtaKAM9qnPX~N-O9oHjVgOPskiGo89w__
+
+#EXTINF:-1 tvg-id="N94" tvg-name="KBS Story" tvg-logo="https://padmin.static.kbs.co.kr/live/2025/3/11/1741700048990_443891.png" group-title="KBS",KBS Story
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://onair.kbs.co.kr/
+https://kbsnw.gscdn.kbs.co.kr/kbsnw-01/kbsnw-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudy5nc2Nkbi5rYnMuY28ua3Iva2JzbnctMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODIzODUwOX19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=LKhDvhz-xChjVuc-iMp8~AyBZ0WwQ0Dxl6BLzyFbKNu~yNJKCnLDZPXImkf0C9gXLOe3HD1x8jpexNEq~rJzp8BdxtcyvQoqIgMpANAUWNmeQt6IkIM3y6hOnth2BfsSoZGBcevxMDHG4AYcW1T2fbwAxj~H3YKqDsL-DKH3ST7YbZ3-CB4V84KlPhAmdcYE9OSNK~SZwpyPpKY~mWIlY8c8fIsjON1fAD5wBUIx69aZCRC0p0zh6BUHj4VIictya4ZQ7t0uozil-eAhICJj1R0Zin4ARa71jCjEZBeqS5OCpupSR1m2lsXifNbLzzXuDrMnrLK0pROBQpmUhRL-wg__
 
