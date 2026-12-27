@@ -1,15 +1,10 @@
 #EXTM3U
 # Playlist created by @kgkaku
-# Generated on: 2026-12-27 at 12:52:06
-# Total: 2 | Active: 2
+# Generated on: 2026-12-27 at 21:59:52
+# Total: 1 | Active: 1
 
-#EXTINF:-1 tvg-id="N94" tvg-name="KBS Story" tvg-logo="https://padmin.static.kbs.co.kr/live/2025/3/11/1741700048990_443891.png" group-title="KBS",KBS Story
+#EXTINF:-1 tvg-id="12" tvg-name="KBS2" tvg-logo="https://padmin.static.kbs.co.kr/live/2025/2/3/1738538621669_433753.png" group-title="KBS",KBS2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://onair.kbs.co.kr/
-https://kbsnw.gscdn.kbs.co.kr/kbsnw-01/kbsnw-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudy5nc2Nkbi5rYnMuY28ua3Iva2JzbnctMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODU0ODY3N319fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=On-TO1oysFxFu-J8rzUfQgObPIa2B~NFfGISvdZ-Isn8il3Eoeb7tQ3OhDc8q1WDukyklUYOSITIseLjqdbWtuQuJ8hOjXZMziqT3LwIt9UMVZPxEcywHyskSsTNyXELw3g4FHZInxBjJ3b3gYMunOXZy3HQXXvPxq07Jtr72YTzZ6q0pYA7xFQl9t61qoPWaS7cKXZALLr8-iEb9NZaTG1WnXgHIeXtMknq7YX8NziumhsN5FP1~uzgyiPPz-iUd1OH-pfU3uhLB4gNCHMp7n5IfLXe78csvHEurQwOdQjmAVm1iNJyRQj4ghwIuBppyJqmpf18lWBz6FvGLIwyLg__
-
-#EXTINF:-1 tvg-id="N96" tvg-name="KBS Kids" tvg-logo="https://padmin.static.kbs.co.kr/live/2025/3/11/1741700049148_443915.png" group-title="KBS",KBS Kids
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://onair.kbs.co.kr/
-https://kbsnkids.gscdn.kbs.co.kr/kbsnkids-01/kbsnkids-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNua2lkcy5nc2Nkbi5rYnMuY28ua3Iva2JzbmtpZHMtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODU0ODY1OX19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=TOVRqiFUFp27yhpX9d5j1ondXVd4jxAkckLBsFLNIyBLI59TgR~craVV7DINJXkK7cWicyhS991xQlEOgu59snBOAhZlJIt1EwGi1AfmM1SjTwYAbniFnxQ0nJr~79szwKD9OFC8PXDBcb7JfBnKtjavc4HbdOoRj3dqPJulsKOYT4CHFPBMNbcjYLFsgwCu-2~q9j1w~LveJkZ3oKk62v1OcVVgvbEOhd-quzz1n4rUqKjA5vPrJyMo8tmDMSHZtYfkMe3jtuYJjZxmv-vNiMCsI0aZkbSFDsFHwi91wTZcObz6FsmDlfpO0S5epvHbXgQGXjvaqLSxfv3m0-cceg__
+https://2tv.gscdn.kbs.co.kr/2tv_1.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8ydHYuZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg1ODE0Mjd9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=bOMoeSsHFKhaU57vu72xlFp2P8P7cEr8Tru7sZVmliRne4zP02WyLAx42L37uk1I0V7ermGf5Z6mdMKdOMDeJOQ45ULLoBvthKdzoHx8DwwjeSarhfK6RI4W5dR3QPrYrwkZ~JSFyXtse9AfXi-aYESf-QBazf6gjhBy~kEphsN0YivGGPYi0KvaQx8PfAf73oTeWgBDFkgVnTXZhutf3CEw0dz5ZpRD-89DTA2j2f-I2A~4VSgCWPVn3chZiu4nLQhl~e6Nb14euCFh2EXINlN-9umyAvqsGbph7MBjNiPhqiDEpAzI4pKk29UXVof~5Sw8HGxfyKwvHTqvTJfd0Q__
 
