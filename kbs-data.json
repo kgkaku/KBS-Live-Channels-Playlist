@@ -1,27 +1,20 @@
 {
   "credit": "Playlist created by @kgkaku",
-  "generated_at": "2026-12-28T15:52:27.199999",
-  "total_channels": 3,
-  "active_channels": 3,
+  "generated_at": "2026-12-29T14:44:20.395539",
+  "total_channels": 2,
+  "active_channels": 2,
   "channels": [
     {
-      "name": "KBS1",
-      "code": "11",
-      "service_url": "https://1tv.gscdn.kbs.co.kr/1tv_3.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xdHYuZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg2NDU4MTF9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=WdkaH-utAaMkwtEd9RaeboeC3acM7rPmzTgCeW3KkCh2ae2T1VRcrIIIpJ-bj1IRApZPOd~kzTHtWrImc~FOt-~Ek8xXgwYqmS919jukHVClV8mDU33GJm2TsVXuoFB4zopMWtOYwmQCpmGxLzdcKOnC0ufKLQhEh9BX-fL2PTdk9wkvGfOi-~Y0NeIamhAwMFn6ibVg9aHEGdSjjyr7rhGY9MPma9NKh8bhvYFegGbnxhWmlFtr9tFANNE056x7QHpi7seB03xQG10zmfUm1og~LH-l3sJ0a4V-P8OQaiDanPmHOuv4q-OwGnLhmOtzPWmRyxPHV8OmAXaowRO0-g__",
-      "logo": "https://padmin.static.kbs.co.kr/live/2025/2/3/1738538621612_433742.png",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-    },
-    {
-      "name": "KBS Life",
-      "code": "N93",
-      "service_url": "https://kbsnlife.gscdn.kbs.co.kr/kbsnlife-01/kbsnlife-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNubGlmZS5nc2Nkbi5rYnMuY28ua3Iva2JzbmxpZmUtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODY0NTg5M319fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=mMIcHqKj4CsCszGbkNBYzHv69gx1OgLvvxsgBNu8u4~orSoVcmh9lbQhp~Othz4wKpFanK4GhOKfxwYk0j1k1BIX6IkFbIRm5i91aQf1-u~CuS8NUlzAVfIUhBgD71QnQZKUwBFEA2B49fkHFXI0pD4WySmN0c-9Z2mpqQF5DLcgexS3GwzAD83liItomV3YxP~n2VhC-Gq36EE7UZPeWVgPf0av46SbSLc08QJZwws67GRkM-3yxhYGZ0P5z3Db06p7hVmHCcJBKm1BInwIg4JzoZPRrPeQ68IIXp6wIvyzHcfFEauWChJ8tK95Xwx57T9ptvs7Ti~TtM0adKCASA__",
-      "logo": "https://padmin.static.kbs.co.kr/live/2025/3/11/1741700049056_443904.png",
+      "name": "KBS24",
+      "code": "81",
+      "service_url": "https://news24.gscdn.kbs.co.kr/news24-02/news24-02_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9uZXdzMjQuZ3NjZG4ua2JzLmNvLmtyL25ld3MyNC0wMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4NzI4MTU3fX19XX0_&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=H-9A2ufT4PwjqAlhpsAOwEPB8Ery4a~BPrRSOqc53WrSjz4k9b26MyT58SiHxpkQ7-0OXSkYOFWqxwGFzCHXGkaTb~a7qEKCHZGLpo7lSja1Io8RLtmRS6B~hZ~cOtTKZ4JKxczOIiMiuJgPHzq60dF-3Z36jcNqUIpidYAfRpdy0SNcgIIvTsB0uNEdf4NK5wgSIWdXUWvagQz2xVr4GIHye9lj71xRiPzKJlO0-TwwWiloXAJ8Wvtq0cASmGJqdTpyBSsQQIUgU4wB2~z3MYOngawMU3ux91ZprjIA-lWoWS9hZhk7vl4Xyuud2kSmZFsC0Iz~yftMwE~vIUBCew__",
+      "logo": "https://padmin.static.kbs.co.kr/live/2025/3/21/1742522477055_445256.png",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
     },
     {
       "name": "KBS Kids",
       "code": "N96",
-      "service_url": "https://kbsnkids.gscdn.kbs.co.kr/kbsnkids-01/kbsnkids-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNua2lkcy5nc2Nkbi5rYnMuY28ua3Iva2JzbmtpZHMtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODY0NTkyMn19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=N7wAfKy~7H0Ne1~09cLc-QpOwQ6iuufIhNGtDeXt-4HGfzLHTZ~vcK5TE5R3lPtnlJXodSKqFzMdB1kQliRyrj9frTWpQqJg9Ev1Gs1t8BqBVxFE26fqIpdo3MYUg1k1zB7u6Lb58YSyAhLGinKSLaNxuyMtJNoBz-FPM9OsiPttHoadei4QyQXEpwdx60su9fGNJ5X-7UTgCdMVAnXGsEGsuYPcVTlURHYNQSWl9SBu4LzlV49ysfRK0JVfZw34xm966KU89TPuNiYfad6SrH8bFzxlDsyKaq1Bc9HkjIG93JsgZB2epEn4EkohDXvLWovdxyldcmzcvdsFvY51xw__",
+      "service_url": "https://kbsnkids.gscdn.kbs.co.kr/kbsnkids-01/kbsnkids-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNua2lkcy5nc2Nkbi5rYnMuY28ua3Iva2JzbmtpZHMtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODcyODIwNX19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=hFaripva5Mj1K7yWIDAriTbdd~N1co~Adf6L0m9czVkUeY4~yMyJmlmqMup5VY3oorIC6opjJW8eGIVMHVO7NZnyQclmyXe3XTVuBYqb05e6F-jU4n3ZST~KRfG9YbuXUtU8h-8Z3VZBf~h6RT1UxmM6Hdf19Z7WOojlroXHNIIy9PvZgC5BYXjPupPJssno8RORDknJDUKQiiy22z-1llMm0KVk6dNOL3~JsEXtZ8WtEkrkz6uOF23UhSBOdJqAeb5ir2rd6q4bfrK9pStuiwN2OxLXZ5zXYUv~wHKrlCPCyz2jH2bTfFODMQVddHexQ~xZQT7ATWS7m7riYUg94w__",
       "logo": "https://padmin.static.kbs.co.kr/live/2025/3/11/1741700049148_443915.png",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
     }
