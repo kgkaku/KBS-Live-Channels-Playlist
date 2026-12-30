@@ -1,15 +1,15 @@
 #EXTM3U
 # Playlist created by @kgkaku
-# Generated on: 2026-12-30 at 05:32:20
+# Generated on: 2026-12-30 at 13:52:24
 # Total: 2 | Active: 2
 
 #EXTINF:-1 tvg-id="N93" tvg-name="KBS Life" tvg-logo="https://padmin.static.kbs.co.kr/live/2025/3/11/1741700049056_443904.png" group-title="KBS",KBS Life
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://onair.kbs.co.kr/
-https://kbsnlife.gscdn.kbs.co.kr/kbsnlife-01/kbsnlife-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNubGlmZS5nc2Nkbi5rYnMuY28ua3Iva2JzbmxpZmUtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODc4MTQ5MX19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=jqqjTBTv441cxtbSjm8OUpdcA2CK0C~6mR5wKrgvGcGrMZZZh6UQ2L2LvHRoLsR8cAiKmHlRvz4etPJTDWaBCwSUjZk59oTH0Uc5RJKtmm2Xrv4~frF7CcsXHS5mQwHoONYZlKU01PpsnlerHCt1yptSSfZqU9173aERH80M-AQzMbcr63FKa~B18HGd1GjYcAy8y0DzE6DiwikEUmSM29CZSCdu4Bd7xbtBKOoBKaZ7OzL-pL3UEMq5P7oTQk4442lrkca4uU00qllq9lVMxGCH~stPIpiuLAMF36AsaX~k96znFiMVMRpDGVtVy5l-Regcj7slJ4hSNklaiT~Wcg__
+https://kbsnlife.gscdn.kbs.co.kr/kbsnlife-01/kbsnlife-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNubGlmZS5nc2Nkbi5rYnMuY28ua3Iva2JzbmxpZmUtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODgxMTQ4MH19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=VRJIlOMt6g40b60wuOd3HRnTQ7u2dBpaaMCU052NwPwv8fIJOp3J-T1OWyo1GDh-YGeEDf5UQxXVQTp075bIjaANtOjEgHeK8GlS7McMgueGtzVqDC8ipJjQ-oLzro~2pF00vKDgvSz4A7zJEKesa-LGpXClPqe-cBi2Vo5g1xnv5Dj-jTV0n4xK~92e0r9z75KIDoiaObvbFqmMDwAlW1Hh1GyNWgSc6aikoppbpgN61Z8j~QEA5QLB4DpYy1aSmQDYmcEszdJf50VfJtl7ZpSsrMG~AlAfUg9QvAVlXQNEascKMPQwz7S0Pi7uT8WZrxHC7uA5x2mV4kQdqxiIIg__
 
 #EXTINF:-1 tvg-id="N94" tvg-name="KBS Story" tvg-logo="https://padmin.static.kbs.co.kr/live/2025/3/11/1741700048990_443891.png" group-title="KBS",KBS Story
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://onair.kbs.co.kr/
-https://kbsnw.gscdn.kbs.co.kr/kbsnw-01/kbsnw-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudy5nc2Nkbi5rYnMuY28ua3Iva2JzbnctMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODc4MTQ1OX19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=OcPis12QAw5l4KA~iR7ZWr5sbFlCIntNPvlELZKsPCiZeGrD-IX2VacFyL4FiXKcTdWgY2fFKxKdlquxCh-FdEQcFqtSta8yg~yyAd3zZAqe-rOy7W5RaHDEH-tG0z3TM0s2Zbl0dTFZc9CUQrp6rdiB9znQt7buk57HP3e0DB3H8L8w7iLu-8lnRWqPHitNWv~sJlxXs-fq8bBe8jii1FfQOZID82kcQj59yaRlOkJKjn4wdvdw3c4i1lGZq3YaZK5KSBZVO1lNLUwC2yUy0TCVHOMdTCMMclWwhVVuH3iJdjpz6ZT4ctcKWHdxtkVoA12SG4gvlqw0aVJE53eB0w__
+https://kbsnw.gscdn.kbs.co.kr/kbsnw-01/kbsnw-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudy5nc2Nkbi5rYnMuY28ua3Iva2JzbnctMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODgxMTUyNX19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=b8WuLLee3J7TY6y9QwAcXB5tT8u3uZ~3J130T-lWvJVqSwGtPNcv9a0y8U3rYYQGr6iNxF2Yg3a8C-2nc-e5hyzec--M4MGy-jzMvsOvxR2qFe3ZEcGEpPoLqUhnaiQ239ZwntrGjbW-AcYdFxQCeBsQUyAOTTAdCIpNr5pF7WKz8ShsLMvPxvTs1PD04NP9JbReNJE2mgBB~jk~I7JzjmEwtoTrhI6zFDwXhi32r1IMYa~AK6x3Wj5U7YjRg0HBSvQo7sdXjJ5eMhkNBPFcHfOr~TjOKlcTS-XRXFXp8b7vVvNwUWPFuGD81yOQ0HABcXBq5u8~q3U2~keUXgMc3Q__
 
